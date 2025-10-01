@@ -5,7 +5,7 @@ import { SiVercel } from "react-icons/si";
 export default function Footer() {
   return (
     <footer className="bg-black text-white p-6 flex flex-col items-center gap-4">
-      <p>© {new Date().getFullYear()} Khurram Shahzad VIP</p>
+      <p>© {new Date().getFullYear()} Khurram Shahzad</p>
       <div className="flex gap-6 text-2xl">
         <a href="https://facebook.com" target="_blank" className="hover:text-blue-400"><FaFacebook /></a>
         <a href="https://tiktok.com/@khurramshazad1214" target="_blank" className="hover:text-pink-500"><FaTiktok /></a>
